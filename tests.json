@@ -1,0 +1,69 @@
+{
+  "tests": [
+    {
+      "name": "Small Balanced Problem",
+      "description": "Маленькая задача с идеальным балансом",
+      "workstations": 2,
+      "operations": [
+        {"id": 1, "duration": 10},
+        {"id": 2, "duration": 15},
+        {"id": 3, "duration": 5},
+        {"id": 4, "duration": 20}
+      ],
+      "expected_optimal": 25
+    },
+    {
+      "name": "Medium Production Line", 
+      "description": "Средняя производственная линия",
+      "workstations": 3,
+      "operations": [
+        {"id": 1, "duration": 10},
+        {"id": 2, "duration": 15},
+        {"id": 3, "duration": 20},
+        {"id": 4, "duration": 5},
+        {"id": 5, "duration": 25},
+        {"id": 6, "duration": 12},
+        {"id": 7, "duration": 8},
+        {"id": 8, "duration": 18},
+        {"id": 9, "duration": 7},
+        {"id": 10, "duration": 14}
+      ],
+      "expected_optimal": 45
+    },
+    {
+      "name": "Large Complex Problem",
+      "description": "Большая сложная задача",
+      "workstations": 4,
+      "operations": [
+        {"id": 1, "duration": 15},
+        {"id": 2, "duration": 22},
+        {"id": 3, "duration": 8},
+        {"id": 4, "duration": 30},
+        {"id": 5, "duration": 12},
+        {"id": 6, "duration": 18},
+        {"id": 7, "duration": 25},
+        {"id": 8, "duration": 10},
+        {"id": 9, "duration": 14},
+        {"id": 10, "duration": 20},
+        {"id": 11, "duration": 16},
+        {"id": 12, "duration": 9}
+      ],
+      "expected_optimal": 55
+    }
+  ],
+  "algorithm_parameters": {
+    "hill_climbing": {
+      "max_iterations": 1000,
+      "max_plateau_steps": 50
+    },
+    "beam_search": {
+      "beam_width": 15,
+      "max_iterations": 2000
+    },
+    "simulated_annealing": {
+      "initial_temperature": 1000.0,
+      "cooling_rate": 0.95,
+      "max_iterations": 1000
+    }
+  }
+}
